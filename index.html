@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joseph Valeroso Portfolio</title>
+  <link rel="icon" type="png" href="j.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <nav>
+      <h1 class="logo">Joseph Valeroso</h1>
+      <ul class="nav-links">
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <header>
+        <h2>About Me</h2>
+      </header>
+      <div class="about-content">
+
+        <figure>
+          <img src="joseph.jpg" alt="Joseph Valeroso" class="profile-pic">
+        </figure>
+        <p>Hi! I'm Joseph, an IT student of Bohol Island State University - Balilihan Campus. Welcome to my portfolio. Here you can see some of my projects and what I’ve been working on.</p>
+
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <header>
+        <h2>My Projects</h2>
+      </header>
+      <div class="project-cards">
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <header>
+        <h2>Contact Me</h2>
+      </header>
+      <form>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your Name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Your Email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; ADVANCE MERRY CHRISTMAS AND  HAPPY NEW YEAR MAAM. </p>
+  </footer>
+  <script>
+    const form = document.querySelector("form");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault(); // dili mo refresh ang page
+
+      alert("Message sent successfully! Thank you 😊");
+
+      form.reset(); // clear ang inputs
+    });
+  </script>
+
+</body>
+
+</html>
